@@ -68,10 +68,10 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
   .hero-actions{display:flex; flex-wrap:wrap; gap:12px;}
   .hero-photos{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
   .hero-photos figure{background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px; aspect-ratio:1/1; display:flex; align-items:center; justify-content:center;}
-  .hero-photos img{max-height:100%; object-fit:contain;}
+  .hero-photos img{width:100%; height:100%; object-fit:contain;}
 
   /* Diferenciales */
-  .pluses{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); margin-top:44px;}
+  .pluses{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); margin-top:44px;}
   .plus{background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; display:flex; gap:12px; align-items:flex-start; font-size:.95rem;}
   .plus b{display:block; font-family:'Outfit',sans-serif; color:var(--azul-dark); font-size:1rem;}
   .plus .dot{width:10px; height:10px; border-radius:50%; background:var(--mostaza); margin-top:7px; flex:none;}
@@ -82,17 +82,23 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
   .head h2{font-size:clamp(1.6rem,3.2vw,2.2rem); margin-bottom:10px;}
   .head p{color:var(--soft); font-size:1.03rem;}
   .alt{background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .grid{display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(210px,1fr));}
+  .grid{display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(150px,1fr));}
+  @media(min-width:900px){.grid{gap:16px; grid-template-columns:repeat(auto-fill,minmax(200px,1fr));}}
+  @media(max-width:520px){.prod .body{padding:10px 12px 12px;} .prod h3{font-size:.98rem;} .prod p{font-size:.84rem;}}
   .prod{background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column;}
   .alt .prod{background:var(--base);}
-  .prod figure{aspect-ratio:1/1; background:#fff; display:flex; align-items:center; justify-content:center; padding:12px;}
-  .prod img{max-height:100%; object-fit:contain;}
+  .prod figure{aspect-ratio:1/1; background:#fff; padding:12px; overflow:hidden;}
+  .prod img{width:100%; height:100%; object-fit:contain;}
   .prod .body{padding:14px 16px 16px; display:flex; flex-direction:column; gap:4px; flex:1;}
   .prod h3{font-size:1.05rem;}
   .prod .brand{font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; color:var(--oxblood); font-weight:600;}
   .prod p{font-size:.9rem; color:var(--soft);}
   .prod a.more{margin-top:auto; padding-top:8px; font-size:.88rem; font-weight:600; color:var(--azul);}
   .prod a.more:hover{text-decoration:underline;}
+  .more-card{background:var(--azul)!important; color:#fff; justify-content:center;}
+  .more-card h3{color:#fff;}
+  .more-card p{color:rgba(255,255,255,.85)!important;}
+  .more-card .more{color:#fff!important; text-decoration:underline; margin-top:8px; font-weight:600; font-size:.9rem;}
   .note-card{background:var(--azul); color:#fff; border-radius:10px; padding:22px; display:flex; flex-direction:column; justify-content:center; gap:8px;}
   .note-card h3{color:#fff;}
   .note-card p{color:rgba(255,255,255,.85); font-size:.95rem;}
@@ -182,10 +188,10 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
         </div>
       </div>
       <div class="hero-photos">
-        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/2-0a3cefa6532e01300717647018990735-1024-1024.webp" alt="Silla de oficina Rolic Cool"></figure>
-        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-e4f21ad4426969810317647015089282-1024-1024.webp" alt="Silla Rolic Prima"></figure>
-        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/17-27194adb2aecfc1c9d16861708913906-1024-1024.webp" alt="Silla Rossi Rio"></figure>
-        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/3-a5049df09e5d3cb9cd17084614876386-1024-1024.webp" alt="Silla de oficina Rossi Citiz"></figure>
+        <figure><img src="img/productos/rolic-link.jpg" alt="Silla de oficina Rolic Link"></figure>
+        <figure><img src="img/productos/rolic-prima.jpg" alt="Silla Rolic Prima"></figure>
+        <figure><img src="img/productos/rolic-tandem.jpg" alt="Tándem Rolic"></figure>
+        <figure><img src="img/productos/rossi-rio.jpg" alt="Silla Rossi Rio"></figure>
       </div>
     </div>
 
@@ -203,26 +209,27 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
   <div class="container">
     <div class="head">
       <span class="tag">Oficinas</span>
-      <h2>Sillas de oficina y escritorios</h2>
-      <p>Operativas, gerenciales y de visita. Las Rolic Link, Grou y Cool son las que más salen para equipar oficinas.</p>
+      <h2>Sillas de oficina, sillones y escritorios</h2>
+      <p>Operativas, gerenciales y de visita. Las Rolic Link, Grou y Cool son las más solicitadas para equipar oficinas.</p>
     </div>
     <div class="grid">
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/2-0a3cefa6532e01300717647018990735-1024-1024.webp" alt="Silla de oficina Rolic Cool"></figure>
-        <div class="body"><span class="brand">Rolic</span><h3>Cool</h3><p>Certificado INTI y Sello de Buen Diseño Argentino.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rolic-cool-tao8u/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/5-1012f7f4dc059316cf17647010212998-1024-1024.webp" alt="Silla de oficina Rolic Link"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rolic-link.jpg" alt="Silla de oficina Rolic Link"></figure>
         <div class="body"><span class="brand">Rolic</span><h3>Link</h3><p>Certificado INTI y Sello de Buen Diseño Argentino.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rolic-link-lbr1h/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-2382d7d0dfe370fcb917647022128389-1024-1024.webp" alt="Silla de oficina Rolic Grou"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rolic-grou.jpg" alt="Silla de oficina Rolic Grou"></figure>
         <div class="body"><span class="brand">Rolic</span><h3>Grou</h3><p>Certificado INTI.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rolic-grou-x2uw8/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/3-a5049df09e5d3cb9cd17084614876386-1024-1024.webp" alt="Silla de oficina Rossi Citiz"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rolic-cool.jpg" alt="Silla de oficina Rolic Cool"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Cool</h3><p>Certificado INTI y Sello de Buen Diseño Argentino.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rolic-cool-tao8u/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-citiz.jpg" alt="Sillón de oficina Rossi Citiz"></figure>
         <div class="body"><span class="brand">Rossi</span><h3>Citiz</h3><p>Con ensayos del INTI de ergonomía.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-citiz/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-5180509baa46f935c917086095310446-1024-1024.webp" alt="Silla de oficina Rossi India"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-india.jpg" alt="Silla de oficina Rossi India"></figure>
         <div class="body"><span class="brand">Rossi</span><h3>India</h3><p>Con ensayos del INTI de ergonomía.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-india/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/3-a6cfd7d7e11a54010617085325031637-1024-1024.webp" alt="Silla de oficina Rossi Tokio"></figure>
-        <div class="body"><span class="brand">Rossi</span><h3>Tokio</h3><p>Silla operativa.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-tokio/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-5de06da6c0527ae7df17169976770697-1024-1024.webp" alt="Silla de oficina Rossi Mint"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-tokio.jpg" alt="Silla de oficina Rossi Tokio"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Tokio</h3><p>Silla ejecutiva.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-tokio/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-mint.jpg" alt="Silla de oficina Rossi Mint"></figure>
         <div class="body"><span class="brand">Rossi</span><h3>Mint</h3><p>Silla operativa.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-mint/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/4-dd173ea73988669acb17085361588189-1024-1024.webp" alt="Escritorio Rossi Lima"></figure>
-        <div class="body"><span class="brand">Rossi</span><h3>Escritorios</h3><p>Lima, Laurel y más, para cada puesto.</p><a class="more" href="https://www.gebenargentina.com/home-office/escritorios1/" target="_blank" rel="noopener">Ver escritorios</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-ovo.jpg" alt="Sillón Rossi Ovo"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Sillón Ovo</h3><p>Para recepciones y espacios de espera.</p><a class="more" href="#cotizar">Consultar</a></div></article>
+      <a class="prod more-card" href="#cotizar"><div class="body"><h3>Y muchos modelos más</h3><p>Operativas, gerenciales, de visita, escritorios y guardado. Trabajamos todo el catálogo de Rossi y Rolic: contanos qué buscás.</p><span class="more">Pedir cotización</span></div></a>
     </div>
   </div>
 </section>
@@ -235,12 +242,15 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
       <p>Cotizamos por cantidad, desde un aula hasta una escuela entera o un salón completo.</p>
     </div>
     <div class="grid">
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/161-ad21b299871ade082616861737974111-1024-1024.webp" alt="Silla Rossi Smile"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-smile.jpg" alt="Silla Rossi Smile"></figure>
         <div class="body"><span class="brand">Rossi</span><h3>Smile</h3><p>Para aulas y comedores. También con brazos.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rossi-smile/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/17-27194adb2aecfc1c9d16861708913906-1024-1024.webp" alt="Silla Rossi Rio"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-rio.jpg" alt="Silla Rossi Rio"></figure>
         <div class="body"><span class="brand">Rossi</span><h3>Rio</h3><p>Para comedores, heladerías y patios de comida.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rossi-rio/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-e4f21ad4426969810317647015089282-1024-1024.webp" alt="Silla Rolic Prima"></figure>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rolic-prima.jpg" alt="Silla Rolic Prima"></figure>
         <div class="body"><span class="brand">Rolic</span><h3>Prima</h3><p>Sirve de pupitre: con paleta a la izquierda, a la derecha o sin paleta.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rolic-prima-8k0mf/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-malba.jpg" alt="Silla Rossi Malba"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Malba</h3><p>Silla de visita, con ensayos del INTI.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rossi-malba/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <a class="prod more-card" href="#cotizar"><div class="body"><h3>Entre muchas otras</h3><p>Sillas escolares, pupitres y sillas para gastronomía en distintos colores. Pedinos opciones para tu espacio.</p><span class="more">Pedir cotización</span></div></a>
     </div>
   </div>
 </section>
@@ -250,12 +260,20 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
     <div class="head">
       <span class="tag">Salas de espera</span>
       <h2>Tándem y sillas de visita</h2>
-      <p>Para consultorios, clínicas, oficinas de atención al público y recepciones.</p>
+      <p>Para consultorios, clínicas, oficinas de atención al público y recepciones. Rossi y Rolic tienen líneas completas: estos son algunos ejemplos.</p>
     </div>
     <div class="grid">
-      <div class="note-card"><h3>Línea tándem</h3><p>Asientos unidos en una misma estructura, de Rossi y de Rolic. Te armamos la combinación según el espacio: pedila en la cotización.</p></div>
-      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-811bb636c4c83ffe1117086160291926-1024-1024.webp" alt="Silla Rossi Malba"></figure>
-        <div class="body"><span class="brand">Rossi</span><h3>Malba</h3><p>Silla de visita, con ensayos del INTI.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rossi-malba/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rolic-tandem.jpg" alt="Tándem Rolic tapizado"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Tándem</h3><p>Versiones en cromo o negro, tapizadas o no.</p><a class="more" href="#cotizar">Consultar</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-tandem-fresa.jpg" alt="Tándem Rossi Fresa"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Tándem Fresa</h3><p>Una de las variantes de la línea tándem de Rossi.</p><a class="more" href="#cotizar">Consultar</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rossi-tandem-mint.jpg" alt="Tándem Rossi Mint"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Tándem Mint</h3><p>Otra de las variantes de Rossi.</p><a class="more" href="#cotizar">Consultar</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rolic-tandem-prima.jpg" alt="Tándem Rolic Prima"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Tándem Prima</h3><p>La Prima en versión tándem.</p><a class="more" href="#cotizar">Consultar</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="img/productos/rolic-stol.jpg" alt="Silla Rolic Stol"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Stol</h3><p>De la línea de visita y espera de Rolic.</p><a class="more" href="#cotizar">Consultar</a></div></article>
+      <a class="prod more-card" href="#cotizar"><div class="body"><h3>Toda la línea de espera</h3><p>Tándem de Rossi y Rolic en distintos modelos y cantidades de cuerpos, y sillas de visita. Te armamos la combinación según el espacio.</p><span class="more">Pedir cotización</span></div></a>
     </div>
   </div>
 </section>
@@ -392,7 +410,7 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
   <div class="container">
     <div class="head">
       <span class="tag">Locales</span>
-      <h2>Vení a probarlas</h2>
+      <h2>Vení a probar</h2>
     </div>
     <div class="stores">
       <div class="store"><h3>Local Almagro</h3><p>Lavalle 3100, frente al Shopping Abasto, CABA.<br>Lunes a viernes de 10 a 13 y de 14 a 19, sábados de 11 a 19.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Geben+Argentina+Lavalle+3100&amp;query_place_id=ChIJjyYqSYTLvJUR80miW63LRFs" target="_blank" rel="noopener">Cómo llegar</a></div>
