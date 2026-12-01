@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empresas y mayoristas | Geben Argentina</title>
+<meta name="description" content="Sillas de oficina, escolares, de comedor y de espera para empresas, instituciones y comercios. Distribuidores oficiales de Rossi y Rolic. Factura A y entregas en todo el país.">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Píxel de Meta -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1044210472455238');fbq('track','PageView');
+</script>
+<!-- Google (GA4 y Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BRJS5M1CET"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286');
+</script>
+
+<style>
+  :root{
+    --oxblood:#9B271C; --oxblood-dark:#7A1E15;
+    --azul:#305C7D; --azul-dark:#234459;
+    --mostaza:#CE8A39; --oliva:#7D8453; --terracotta:#C25A3A;
+    --trigo:#F6E3C1; --base:#F5F3EF; --carbon:#2B2B2B; --soft:#5E5753;
+    --line:#E4DDD6; --card:#FFFFFF;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',sans-serif; color:var(--carbon); background:var(--base); line-height:1.6; overflow-x:hidden;}
+  h1,h2,h3{font-family:'Outfit',sans-serif; font-weight:700; letter-spacing:-0.01em; color:var(--azul-dark);}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .container{max-width:1160px; margin:0 auto; padding:0 20px;}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:14px 26px; border-radius:6px;
+       font-family:'Outfit',sans-serif; font-weight:600; font-size:1rem; cursor:pointer; border:none; transition:background .2s, transform .2s;}
+  .btn-primary{background:var(--oxblood); color:#fff;}
+  .btn-primary:hover{background:var(--oxblood-dark); transform:translateY(-1px);}
+  .btn-ghost{background:#fff; color:var(--carbon); border:1.5px solid var(--line);}
+  .btn-ghost:hover{border-color:var(--azul); color:var(--azul);}
+  .btn svg{flex:none;}
+
+  /* Encabezado */
+  header{position:sticky; top:0; z-index:50; background:rgba(245,243,239,.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);}
+  nav{display:flex; align-items:center; justify-content:space-between; padding:12px 20px; max-width:1160px; margin:0 auto; gap:16px;}
+  nav img{height:36px; width:auto;}
+  .nav-links{display:none; gap:22px; font-size:.92rem; color:var(--soft);}
+  .nav-links a:hover{color:var(--azul);}
+  @media(min-width:900px){.nav-links{display:flex;}}
+  nav .btn{padding:10px 18px; font-size:.92rem;}
+
+  /* Portada */
+  .hero{padding:64px 0 56px; background:linear-gradient(180deg, #fff 0%, var(--base) 100%);}
+  .hero-grid{display:grid; gap:40px; align-items:center;}
+  @media(min-width:960px){.hero-grid{grid-template-columns:1.1fr .9fr;}}
+  .tag{display:inline-block; font-family:'Outfit',sans-serif; font-weight:600; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--oxblood); margin-bottom:14px;}
+  .hero h1{font-size:clamp(2rem,4.6vw,3.2rem); line-height:1.1; margin-bottom:18px;}
+  .hero p.lead{font-size:1.1rem; color:var(--soft); max-width:560px; margin-bottom:28px;}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:12px;}
+  .hero-photos{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+  .hero-photos figure{background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px; aspect-ratio:1/1; display:flex; align-items:center; justify-content:center;}
+  .hero-photos img{max-height:100%; object-fit:contain;}
+
+  /* Diferenciales */
+  .pluses{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); margin-top:44px;}
+  .plus{background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; display:flex; gap:12px; align-items:flex-start; font-size:.95rem;}
+  .plus b{display:block; font-family:'Outfit',sans-serif; color:var(--azul-dark); font-size:1rem;}
+  .plus .dot{width:10px; height:10px; border-radius:50%; background:var(--mostaza); margin-top:7px; flex:none;}
+
+  /* Secciones */
+  section{padding:72px 0;}
+  .head{max-width:720px; margin-bottom:34px;}
+  .head h2{font-size:clamp(1.6rem,3.2vw,2.2rem); margin-bottom:10px;}
+  .head p{color:var(--soft); font-size:1.03rem;}
+  .alt{background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .grid{display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(210px,1fr));}
+  .prod{background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column;}
+  .alt .prod{background:var(--base);}
+  .prod figure{aspect-ratio:1/1; background:#fff; display:flex; align-items:center; justify-content:center; padding:12px;}
+  .prod img{max-height:100%; object-fit:contain;}
+  .prod .body{padding:14px 16px 16px; display:flex; flex-direction:column; gap:4px; flex:1;}
+  .prod h3{font-size:1.05rem;}
+  .prod .brand{font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; color:var(--oxblood); font-weight:600;}
+  .prod p{font-size:.9rem; color:var(--soft);}
+  .prod a.more{margin-top:auto; padding-top:8px; font-size:.88rem; font-weight:600; color:var(--azul);}
+  .prod a.more:hover{text-decoration:underline;}
+  .note-card{background:var(--azul); color:#fff; border-radius:10px; padding:22px; display:flex; flex-direction:column; justify-content:center; gap:8px;}
+  .note-card h3{color:#fff;}
+  .note-card p{color:rgba(255,255,255,.85); font-size:.95rem;}
+
+  .two{display:grid; gap:20px;}
+  @media(min-width:860px){.two{grid-template-columns:1fr 1fr;}}
+  .panel{background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px;}
+  .panel h3{font-size:1.25rem; margin-bottom:8px;}
+  .panel p{color:var(--soft); margin-bottom:12px;}
+  .panel ul{list-style:none; display:grid; gap:8px;}
+  .panel li{padding-left:22px; position:relative; font-size:.96rem;}
+  .panel li::before{content:''; position:absolute; left:2px; top:9px; width:9px; height:9px; border-radius:2px; background:var(--oliva);}
+  .panel.mayor{border-top:4px solid var(--mostaza);}
+  .panel.edif{border-top:4px solid var(--terracotta);}
+
+  /* Formulario */
+  .form-wrap{display:grid; gap:28px;}
+  @media(min-width:960px){.form-wrap{grid-template-columns:.8fr 1.2fr;}}
+  .contact-box{display:grid; gap:12px; align-content:start;}
+  .contact-box .btn{width:100%;}
+  .contact-box small{color:var(--soft);}
+  form{background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px;}
+  fieldset{border:none; display:grid; gap:14px; margin-bottom:22px;}
+  legend{font-family:'Outfit',sans-serif; font-weight:700; color:var(--azul-dark); font-size:1.1rem; margin-bottom:6px;}
+  .row{display:grid; gap:14px;}
+  @media(min-width:640px){.row{grid-template-columns:1fr 1fr;}}
+  label{display:block; font-size:.88rem; font-weight:600; margin-bottom:5px;}
+  label .opt{font-weight:400; color:var(--soft);}
+  input[type=text],input[type=tel],input[type=email],select,textarea{width:100%; padding:11px 12px; border:1.5px solid var(--line); border-radius:6px; font:inherit; font-size:.95rem; background:#fff; color:var(--carbon);}
+  input:focus,select:focus,textarea:focus{outline:none; border-color:var(--azul);}
+  textarea{min-height:90px; resize:vertical;}
+  .choices{display:flex; flex-wrap:wrap; gap:8px;}
+  .choices label{display:inline-flex; align-items:center; gap:8px; font-weight:500; padding:8px 12px; border:1.5px solid var(--line); border-radius:6px; cursor:pointer; margin:0;}
+  .choices input{accent-color:var(--oxblood);}
+  .choices label:has(input:checked){border-color:var(--oxblood); background:#FBF2F0;}
+  .hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;}
+  .error{display:none; background:#FDECEA; color:#8A1C12; border-radius:6px; padding:12px 14px; font-size:.92rem; margin-bottom:14px;}
+  .error.show{display:block;}
+  .done{display:none; background:#fff; border:1px solid var(--line); border-radius:12px; padding:28px;}
+  .done.show{display:block;}
+  .done h3{margin-bottom:8px;}
+  .fine{font-size:.82rem; color:var(--soft); margin-top:12px;}
+
+  /* Locales */
+  .stores{display:grid; gap:16px;}
+  @media(min-width:760px){.stores{grid-template-columns:1fr 1fr;}}
+  .store{background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px;}
+  .store h3{font-size:1.1rem; margin-bottom:4px;}
+  .store p{font-size:.93rem; color:var(--soft);}
+  .store a{color:var(--azul); font-weight:600; font-size:.9rem;}
+
+  footer{background:var(--carbon); color:rgba(255,255,255,.75); padding:40px 0 30px; font-size:.88rem;}
+  footer .container{display:grid; gap:10px;}
+  footer a{color:#fff;}
+  .wa-float{position:fixed; right:18px; bottom:18px; width:56px; height:56px; border-radius:50%; background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center; box-shadow:0 8px 22px rgba(0,0,0,.2); z-index:60;}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="https://www.gebenargentina.com/"><img src="img/logo.png" alt="Geben, ir a la tienda"></a>
+    <div class="nav-links">
+      <a href="#oficinas">Oficinas</a>
+      <a href="#escuelas">Escuelas y comedores</a>
+      <a href="#espera">Salas de espera</a>
+      <a href="#edificios">Edificios</a>
+      <a href="#mayoristas">Mayoristas</a>
+    </div>
+    <a class="btn btn-primary" href="#cotizar">Pedir cotización</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="tag">Empresas y mayoristas</span>
+        <h1>Equipamos tus espacios de trabajo</h1>
+        <p class="lead">Somos distribuidores oficiales de Rossi y Rolic. Sillas, escritorios y sillones para oficinas, escuelas, comedores, salas de espera y halls de edificios, y por mayor para comercios y proyectos. Directo de fábrica y con entregas en todo el país.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cotizar">Pedir cotización</a>
+          <a class="btn btn-ghost js-wa" href="https://wa.me/5491135017278?text=Hola%2C%20quiero%20cotizar%20para%20mi%20empresa" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.69.44 3.34 1.28 4.79L2.05 22l5.46-1.43a9.9 9.9 0 0 0 4.53 1.15h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2z"/></svg>
+            Escribinos por WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-photos">
+        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/2-0a3cefa6532e01300717647018990735-1024-1024.webp" alt="Silla de oficina Rolic Cool"></figure>
+        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-e4f21ad4426969810317647015089282-1024-1024.webp" alt="Silla Rolic Prima"></figure>
+        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/17-27194adb2aecfc1c9d16861708913906-1024-1024.webp" alt="Silla Rossi Rio"></figure>
+        <figure><img src="https://dcdn-us.mitiendanube.com/stores/848/957/products/3-a5049df09e5d3cb9cd17084614876386-1024-1024.webp" alt="Silla de oficina Rossi Citiz"></figure>
+      </div>
+    </div>
+
+    <div class="pluses">
+      <div class="plus"><span class="dot"></span><div><b>Asesoramiento</b>Te ayudamos a elegir para cada espacio y cada uso.</div></div>
+      <div class="plus"><span class="dot"></span><div><b>Garantía de 3 años</b>En Rossi y Rolic.</div></div>
+      <div class="plus"><span class="dot"></span><div><b>Stock y logística propia</b>Entregamos en todo el país.</div></div>
+      <div class="plus"><span class="dot"></span><div><b>Factura A y cuenta corriente*</b>Para empresas e instituciones.</div></div>
+      <div class="plus"><span class="dot"></span><div><b>Ensayos del INTI</b>Y Sello de Buen Diseño Argentino, en los modelos que lo tienen.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="oficinas">
+  <div class="container">
+    <div class="head">
+      <span class="tag">Oficinas</span>
+      <h2>Sillas de oficina y escritorios</h2>
+      <p>Operativas, gerenciales y de visita. Las Rolic Link, Grou y Cool son las que más salen para equipar oficinas.</p>
+    </div>
+    <div class="grid">
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/2-0a3cefa6532e01300717647018990735-1024-1024.webp" alt="Silla de oficina Rolic Cool"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Cool</h3><p>Certificado INTI y Sello de Buen Diseño Argentino.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rolic-cool-tao8u/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/5-1012f7f4dc059316cf17647010212998-1024-1024.webp" alt="Silla de oficina Rolic Link"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Link</h3><p>Certificado INTI y Sello de Buen Diseño Argentino.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rolic-link-lbr1h/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-2382d7d0dfe370fcb917647022128389-1024-1024.webp" alt="Silla de oficina Rolic Grou"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Grou</h3><p>Certificado INTI.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rolic-grou-x2uw8/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/3-a5049df09e5d3cb9cd17084614876386-1024-1024.webp" alt="Silla de oficina Rossi Citiz"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Citiz</h3><p>Con ensayos del INTI de ergonomía.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-citiz/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-5180509baa46f935c917086095310446-1024-1024.webp" alt="Silla de oficina Rossi India"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>India</h3><p>Con ensayos del INTI de ergonomía.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-india/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/3-a6cfd7d7e11a54010617085325031637-1024-1024.webp" alt="Silla de oficina Rossi Tokio"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Tokio</h3><p>Silla operativa.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-tokio/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-5de06da6c0527ae7df17169976770697-1024-1024.webp" alt="Silla de oficina Rossi Mint"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Mint</h3><p>Silla operativa.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-de-oficina-rossi-mint/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/4-dd173ea73988669acb17085361588189-1024-1024.webp" alt="Escritorio Rossi Lima"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Escritorios</h3><p>Lima, Laurel y más, para cada puesto.</p><a class="more" href="https://www.gebenargentina.com/home-office/escritorios1/" target="_blank" rel="noopener">Ver escritorios</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="escuelas" class="alt">
+  <div class="container">
+    <div class="head">
+      <span class="tag">Escuelas, comedores y gastronomía</span>
+      <h2>Sillas para aulas, comedores y locales gastronómicos</h2>
+      <p>Cotizamos por cantidad, desde un aula hasta una escuela entera o un salón completo.</p>
+    </div>
+    <div class="grid">
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/161-ad21b299871ade082616861737974111-1024-1024.webp" alt="Silla Rossi Smile"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Smile</h3><p>Para aulas y comedores. También con brazos.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rossi-smile/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/17-27194adb2aecfc1c9d16861708913906-1024-1024.webp" alt="Silla Rossi Rio"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Rio</h3><p>Para comedores, heladerías y patios de comida.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rossi-rio/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-e4f21ad4426969810317647015089282-1024-1024.webp" alt="Silla Rolic Prima"></figure>
+        <div class="body"><span class="brand">Rolic</span><h3>Prima</h3><p>Sirve de pupitre: con paleta a la izquierda, a la derecha o sin paleta.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rolic-prima-8k0mf/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="espera">
+  <div class="container">
+    <div class="head">
+      <span class="tag">Salas de espera</span>
+      <h2>Tándem y sillas de visita</h2>
+      <p>Para consultorios, clínicas, oficinas de atención al público y recepciones.</p>
+    </div>
+    <div class="grid">
+      <div class="note-card"><h3>Línea tándem</h3><p>Asientos unidos en una misma estructura, de Rossi y de Rolic. Te armamos la combinación según el espacio: pedila en la cotización.</p></div>
+      <article class="prod"><figure><img loading="lazy" src="https://dcdn-us.mitiendanube.com/stores/848/957/products/1-811bb636c4c83ffe1117086160291926-1024-1024.webp" alt="Silla Rossi Malba"></figure>
+        <div class="body"><span class="brand">Rossi</span><h3>Malba</h3><p>Silla de visita, con ensayos del INTI.</p><a class="more" href="https://www.gebenargentina.com/productos/silla-rossi-malba/" target="_blank" rel="noopener">Ver el modelo</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="edificios" class="alt">
+  <div class="container">
+    <div class="two">
+      <div class="panel edif">
+        <span class="tag">Edificios y consorcios</span>
+        <h3>Sillones para halls de ingreso</h3>
+        <p>Para administradores de consorcios y desarrolladoras que equipan el hall o los espacios comunes de un edificio.</p>
+        <ul>
+          <li>Sillones directo de fábrica, en la medida que necesita el espacio.</li>
+          <li>Elegís tela, color y relleno.</li>
+          <li>Te asesoramos según el uso y el tránsito del hall.</li>
+          <li>Podés verlos y probarlos en nuestros locales de Almagro y Paternal.</li>
+        </ul>
+      </div>
+      <div class="panel mayor" id="mayoristas">
+        <span class="tag">Mayoristas y proyectos</span>
+        <h3>Por mayor para comercios, estudios y constructoras</h3>
+        <p>Si vendés muebles o equipás proyectos para tus clientes, trabajá con proveedores directos que ya elegimos por calidad.</p>
+        <ul>
+          <li>Sillas Rossi y Rolic, como distribuidores oficiales.</li>
+          <li>Sillones directo de fábrica, con medidas y terminaciones a pedido.</li>
+          <li>Fichas técnicas y ensayos del INTI para tus presentaciones.</li>
+          <li>Precios según el volumen de tu pedido.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cotizar">
+  <div class="container">
+    <div class="head">
+      <span class="tag">Cotización</span>
+      <h2>Contanos qué necesitás</h2>
+      <p>Te respondemos en el día hábil con una propuesta según la cantidad y el uso. Si preferís, escribinos directo.</p>
+    </div>
+    <div class="form-wrap">
+      <div class="contact-box">
+        <a class="btn btn-primary js-wa" href="https://wa.me/5491135017278?text=Hola%2C%20quiero%20cotizar%20para%20mi%20empresa" target="_blank" rel="noopener">WhatsApp 11 3501-7278</a>
+        <a class="btn btn-ghost js-mail" href="mailto:ventas@gebenargentina.com?subject=Cotizaci%C3%B3n%20para%20empresa">ventas@gebenargentina.com</a>
+        <small>Si nos dejás tus datos en el formulario, te contactamos nosotros.</small>
+      </div>
+
+      <div>
+        <form id="form" novalidate>
+          <div class="error" id="error" role="alert"></div>
+
+          <fieldset>
+            <legend>Tu empresa</legend>
+            <div class="row">
+              <div><label for="fEmpresa">Empresa u organización</label><input type="text" id="fEmpresa" maxlength="120" autocomplete="organization"></div>
+              <div><label for="fRubro">Rubro</label>
+                <select id="fRubro">
+                  <option value="">Elegí una opción</option>
+                  <option>Oficina o empresa de servicios</option>
+                  <option>Salud (clínica, consultorio, laboratorio)</option>
+                  <option>Educación (escuela, universidad, instituto)</option>
+                  <option>Gastronomía (restaurante, bar, heladería)</option>
+                  <option>Comercio o venta de muebles</option>
+                  <option>Consorcio o administración de edificios</option>
+                  <option>Estudio de arquitectura o diseño</option>
+                  <option>Constructora o desarrolladora</option>
+                  <option>Industria</option>
+                  <option>Organismo público</option>
+                  <option>Otro</option>
+                </select></div>
+            </div>
+            <div class="row">
+              <div><label for="fEmpleados">Cantidad de empleados</label>
+                <select id="fEmpleados">
+                  <option value="">Elegí una opción</option>
+                  <option>1 a 10</option><option>11 a 50</option><option>51 a 200</option><option>201 a 500</option><option>Más de 500</option>
+                </select></div>
+              <div><label for="fLocalidad">Localidad y provincia</label><input type="text" id="fLocalidad" maxlength="100" placeholder="Por ejemplo: Vicente López, Buenos Aires"></div>
+            </div>
+            <div>
+              <label>¿Para qué es?</label>
+              <div class="choices" id="fUso">
+                <label><input type="radio" name="uso" value="Uso propio"> Uso propio</label>
+                <label><input type="radio" name="uso" value="Reventa en mi comercio"> Reventa en mi comercio</label>
+                <label><input type="radio" name="uso" value="Proyecto para un cliente"> Proyecto para un cliente</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Qué necesitás</legend>
+            <div class="choices" id="fNecesita">
+              <label><input type="checkbox" value="Sillas de oficina"> Sillas de oficina</label>
+              <label><input type="checkbox" value="Sillas para escuelas o comedores"> Sillas para escuelas o comedores</label>
+              <label><input type="checkbox" value="Tándem para salas de espera"> Tándem para salas de espera</label>
+              <label><input type="checkbox" value="Escritorios"> Escritorios</label>
+              <label><input type="checkbox" value="Sillones"> Sillones</label>
+              <label><input type="checkbox" value="Otro"> Otro</label>
+            </div>
+            <div class="row">
+              <div><label for="fCantidad">Cantidad aproximada <span class="opt">(opcional)</span></label><input type="text" id="fCantidad" maxlength="80" placeholder="Por ejemplo: 25 sillas y 10 escritorios"></div>
+              <div><label for="fModelos">Modelos que te interesan <span class="opt">(opcional)</span></label><input type="text" id="fModelos" maxlength="120" placeholder="Por ejemplo: Rolic Link, Rossi Rio"></div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tus datos</legend>
+            <div class="row">
+              <div><label for="fNombre">Nombre y apellido</label><input type="text" id="fNombre" maxlength="80" autocomplete="name"></div>
+              <div><label for="fCargo">Cargo <span class="opt">(opcional)</span></label><input type="text" id="fCargo" maxlength="80" placeholder="Por ejemplo: compras, administración"></div>
+            </div>
+            <div class="row">
+              <div><label for="fWhatsapp">WhatsApp o teléfono</label><input type="tel" id="fWhatsapp" maxlength="30" inputmode="tel" autocomplete="tel" placeholder="11 2345 6789"></div>
+              <div><label for="fMail">Mail</label><input type="email" id="fMail" maxlength="120" inputmode="email" autocomplete="email" placeholder="nombre@empresa.com"></div>
+            </div>
+            <div><label for="fComentarios">Comentarios <span class="opt">(opcional)</span></label><textarea id="fComentarios" maxlength="1000" placeholder="Plazos, medidas del espacio, colores, lo que nos quieras contar"></textarea></div>
+            <div class="hp" aria-hidden="true"><label for="fSitio">Sitio web</label><input type="text" id="fSitio" tabindex="-1" autocomplete="off"></div>
+          </fieldset>
+
+          <button class="btn btn-primary" type="submit" id="enviar">Pedir cotización</button>
+          <p class="fine">* Cuenta corriente sujeta a aprobación crediticia de nuestro departamento de créditos. Usamos tus datos solo para responder esta consulta.</p>
+        </form>
+
+        <div class="done" id="done" role="status">
+          <h3>¡Gracias! Recibimos tu consulta</h3>
+          <p>Te escribimos en el día hábil con una propuesta. Si es urgente, mandanos un WhatsApp al <a class="js-wa" href="https://wa.me/5491135017278?text=Hola%2C%20les%20dej%C3%A9%20una%20consulta%20en%20la%20p%C3%A1gina%20de%20empresas" target="_blank" rel="noopener"><b>11 3501-7278</b></a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="head">
+      <span class="tag">Locales</span>
+      <h2>Vení a probarlas</h2>
+    </div>
+    <div class="stores">
+      <div class="store"><h3>Local Almagro</h3><p>Lavalle 3100, frente al Shopping Abasto, CABA.<br>Lunes a viernes de 10 a 13 y de 14 a 19, sábados de 11 a 19.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Geben+Argentina+Lavalle+3100&amp;query_place_id=ChIJjyYqSYTLvJUR80miW63LRFs" target="_blank" rel="noopener">Cómo llegar</a></div>
+      <div class="store"><h3>Showroom Paternal</h3><p>Balboa 371, La Paternal, CABA.<br>Lunes a viernes de 12 a 18 y sábados de 9 a 13.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Geben+Argentina+Balboa+371&amp;query_place_id=ChIJX4C5Qeq3vJURpVjC3Mq5xDk" target="_blank" rel="noopener">Cómo llegar</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div><b style="color:#fff">Geben Argentina</b> · Distribuidores oficiales de Rossi y Rolic · Entregamos en todo el país</div>
+    <div><a href="https://www.gebenargentina.com/">Tienda online</a> · <a href="https://www.gebenargentina.com/locales/">Nuestros locales</a> · <a class="js-mail" href="mailto:ventas@gebenargentina.com">ventas@gebenargentina.com</a></div>
+    <div>* Cuenta corriente sujeta a aprobación crediticia de nuestro departamento de créditos.</div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="https://wa.me/5491135017278?text=Hola%2C%20quiero%20cotizar%20para%20mi%20empresa" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.69.44 3.34 1.28 4.79L2.05 22l5.46-1.43a9.9 9.9 0 0 0 4.53 1.15h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.24.85.87-3.16-.2-.32a8.24 8.24 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.36-.77-1.86-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.86-.87 2.09 0 1.23.9 2.42 1.02 2.58.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+</a>
+
+<script>
+  /* ===== Configuración ===== */
+  // URL de la aplicación web de Apps Script de la planilla "Consultas de empresas" (termina en /exec).
+  const ENDPOINT = '';
+  // Conversiones de Google Ads (ej.: 'AW-781590286/AbCdEf'). Vacío = no se envía.
+  const GOOGLE_ADS_CONSULTA = '';
+  const GOOGLE_ADS_WHATSAPP = '';
+
+  // De dónde vino: utm_source, o gclid/fbclid si llegó de un anuncio sin utm.
+  const params = new URLSearchParams(location.search);
+  const origen = params.get('utm_source') || (params.get('gclid') ? 'google' : params.get('fbclid') ? 'meta' : 'directo');
+  const campana = params.get('utm_campaign') || '';
+
+  // Clics en WhatsApp y en el mail: se cuentan en Analytics y, si está cargada, como conversión de Google Ads.
+  document.querySelectorAll('.js-wa').forEach(a => a.addEventListener('click', () => {
+    if (window.gtag){
+      gtag('event', 'contacto_whatsapp', { pagina: 'empresas' });
+      if (GOOGLE_ADS_WHATSAPP) gtag('event', 'conversion', { send_to: GOOGLE_ADS_WHATSAPP });
+    }
+    if (window.fbq) fbq('track', 'Contact', { content_name: 'Empresas' });
+  }));
+  document.querySelectorAll('.js-mail').forEach(a => a.addEventListener('click', () => {
+    if (window.gtag) gtag('event', 'contacto_mail', { pagina: 'empresas' });
+  }));
+
+  // Deja un celular argentino como 10 dígitos (código de área + número, sin 0 ni 15). '' si no se puede.
+  function telefonoArgentino(texto) {
+    let d = String(texto || '').replace(/\D/g, '');
+    if (d.indexOf('54') === 0 && d.length >= 12) d = d.slice(2);
+    if (d.indexOf('9') === 0 && d.length === 11) d = d.slice(1);
+    if (d.indexOf('0') === 0) d = d.slice(1);
+    if (d.length === 8) d = '11' + d;
+    if (d.length === 10 && d.indexOf('15') === 0) d = '11' + d.slice(2);
+    if (d.length === 12) {
+      for (const area of [2, 3, 4]) {
+        if (d.substr(area, 2) === '15') { d = d.slice(0, area) + d.slice(area + 2); break; }
+      }
+    }
+    return /^[1-9]\d{9}$/.test(d) ? d : '';
+  }
+
+  (function(){
+    const form = document.getElementById('form');
+    const errorBox = document.getElementById('error');
+    const boton = document.getElementById('enviar');
+    const val = id => document.getElementById(id).value.trim();
+
+    function error(msg, campo){
+      errorBox.textContent = msg; errorBox.classList.add('show');
+      if (campo){ campo.focus(); campo.scrollIntoView({ behavior:'smooth', block:'center' }); }
+      return null;
+    }
+
+    function leer(){
+      const uso = form.querySelector('input[name=uso]:checked');
+      const necesita = [...document.querySelectorAll('#fNecesita input:checked')].map(i => i.value);
+      if (!val('fEmpresa')) return error('Falta el nombre de la empresa u organización.', document.getElementById('fEmpresa'));
+      if (!val('fRubro')) return error('Elegí el rubro.', document.getElementById('fRubro'));
+      if (!val('fLocalidad')) return error('Falta la localidad.', document.getElementById('fLocalidad'));
+      if (!uso) return error('Contanos si es para uso propio, reventa o un proyecto.', document.querySelector('#fUso input'));
+      if (!necesita.length) return error('Marcá al menos una opción de lo que necesitás.', document.querySelector('#fNecesita input'));
+      if (!val('fNombre')) return error('Falta tu nombre.', document.getElementById('fNombre'));
+      const tel = telefonoArgentino(val('fWhatsapp'));
+      if (!tel) return error('Revisá el teléfono: código de área y número, por ejemplo 11 2345 6789.', document.getElementById('fWhatsapp'));
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('fMail'))) return error('Revisá el mail.', document.getElementById('fMail'));
+      return {
+        empresa: val('fEmpresa'), rubro: val('fRubro'), empleados: val('fEmpleados'), localidad: val('fLocalidad'),
+        uso: uso.value, necesita, cantidad: val('fCantidad'), modelos: val('fModelos'),
+        nombre: val('fNombre'), cargo: val('fCargo'), whatsapp: tel, mail: val('fMail').toLowerCase(),
+        comentarios: val('fComentarios'), sitio: val('fSitio'), origen, campana,
+      };
+    }
+
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      errorBox.classList.remove('show');
+      const datos = leer();
+      if (!datos) return;
+      if (!ENDPOINT) { error('El formulario todavía no está conectado. Escribinos por WhatsApp al 11 3501-7278.'); return; }
+      boton.disabled = true; boton.textContent = 'Enviando…';
+      try {
+        // text/plain evita la consulta previa de CORS, que Apps Script no responde.
+        const r = await fetch(ENDPOINT, { method:'POST', body: JSON.stringify(datos), headers: { 'Content-Type':'text/plain;charset=utf-8' } });
+        const res = await r.json();
+        if (!res.ok) throw new Error(res.error || 'No se pudo enviar.');
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'Empresas' });
+        if (window.gtag){
+          gtag('event', 'generate_lead', { form: 'empresas', uso: datos.uso });
+          if (GOOGLE_ADS_CONSULTA) gtag('event', 'conversion', { send_to: GOOGLE_ADS_CONSULTA });
+        }
+        form.hidden = true;
+        document.getElementById('done').classList.add('show');
+        document.getElementById('cotizar').scrollIntoView({ behavior:'smooth', block:'start' });
+      } catch (err) {
+        error((err && err.message && err.message.length < 140 ? err.message : 'No se pudo enviar.') + ' Probá de nuevo o escribinos por WhatsApp al 11 3501-7278.');
+      } finally {
+        boton.disabled = false; boton.textContent = 'Pedir cotización';
+      }
+    });
+  })();
+</script>
+</body>
+</html>
