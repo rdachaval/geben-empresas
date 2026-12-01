@@ -444,7 +444,9 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
 
   // De dónde vino: utm_source, o gclid/fbclid si llegó de un anuncio sin utm.
   const params = new URLSearchParams(location.search);
-  const origen = params.get('utm_source') || (params.get('gclid') ? 'google' : params.get('fbclid') ? 'meta' : 'directo');
+  // ?desde=... marca los links propios (menú de la tienda, mails) sin usar utm, para no pisar en Analytics la fuente original de la visita.
+  const desde = (params.get('desde') || '').replace(/[^a-z0-9-]/gi, '').slice(0, 30);
+  const origen = params.get('utm_source') || (params.get('gclid') ? 'google' : params.get('fbclid') ? 'meta' : desde ? 'tienda: ' + desde : 'directo');
   const campana = params.get('utm_campaign') || '';
 
   // Clics en WhatsApp y en el mail: se cuentan en Analytics y, si está cargada, como conversión de Google Ads.
