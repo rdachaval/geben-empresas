@@ -37,7 +37,6 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
   section[id]{scroll-margin-top:72px;}
-  #mayoristas{scroll-margin-top:144px;}
   body{font-family:'Inter',sans-serif; color:var(--carbon); background:var(--base); line-height:1.6; overflow-x:hidden;}
   h1,h2,h3{font-family:'Outfit',sans-serif; font-weight:700; letter-spacing:-0.01em; color:var(--azul-dark);}
   a{color:inherit; text-decoration:none;}
@@ -115,6 +114,7 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
   .panel li::before{content:''; position:absolute; left:2px; top:9px; width:9px; height:9px; border-radius:2px; background:var(--oliva);}
   .panel.mayor{border-top:4px solid var(--mostaza);}
   .panel.edif{border-top:4px solid var(--terracotta);}
+  .nota-proyectos{margin-top:18px; color:var(--soft); font-size:.96rem;}
 
   /* Formulario */
   .form-wrap{display:grid; gap:28px;}
@@ -181,7 +181,7 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
       <div>
         <span class="tag">Empresas y mayoristas</span>
         <h1>Equipamos tus espacios de trabajo</h1>
-        <p class="lead">Somos distribuidores oficiales de Rossi y Rolic. Sillas, escritorios y sillones para oficinas, escuelas, comedores, salas de espera, halls y SUM de edificios, y por mayor para comercios y proyectos. Directo de fábrica y con entregas en todo el país.</p>
+        <p class="lead">Somos distribuidores oficiales de Rossi y Rolic. Sillas, escritorios y sillones para oficinas, escuelas, comedores, salas de espera, halls y SUM de edificios, y sillones y patas para muebles por mayor. Directo de fábrica y con entregas en todo el país.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#cotizar">Pedir cotización</a>
           <a class="btn btn-ghost js-wa" href="https://wa.me/5491135017278?text=Hola%2C%20quiero%20cotizar%20para%20mi%20empresa" target="_blank" rel="noopener">
@@ -282,7 +282,7 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
 
 <section id="edificios" class="alt">
   <div class="container">
-    <div class="two">
+    <div>
       <div class="panel edif">
         <span class="tag">Edificios y consorcios</span>
         <h3>Halls, SUM y espacios comunes</h3>
@@ -295,17 +295,40 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
           <li>Podés verlos y probarlos en nuestros locales de Almagro y Paternal.</li>
         </ul>
       </div>
-      <div class="panel mayor" id="mayoristas">
-        <span class="tag">Mayoristas y proyectos</span>
-        <h3>Por mayor para comercios, estudios y constructoras</h3>
-        <p>Si vendés muebles o equipás proyectos para tus clientes, trabajá con proveedores directos que ya elegimos por calidad.</p>
+    </div>
+  </div>
+</section>
+
+<section id="mayoristas">
+  <div class="container">
+    <div class="head">
+      <span class="tag">Mayoristas</span>
+      <h2>Sillones y patas para muebles, por mayor</h2>
+      <p>Para mueblerías, tapicerías, carpinterías y fabricantes de muebles. Con stock en Buenos Aires y entregas en todo el país.</p>
+    </div>
+    <div class="two">
+      <div class="panel mayor">
+        <h3>Sillones por mayor</h3>
+        <p>Para sumar sillones a tu mueblería o a tus proyectos.</p>
         <ul>
-          <li>Sillones directo de fábrica, con medidas y terminaciones a pedido.</li>
-          <li>Fichas técnicas y ensayos del INTI para tus presentaciones.</li>
+          <li>A partir de 5 sillones.</li>
+          <li>Directo de fábrica, con medidas, telas y terminaciones a pedido.</li>
           <li>Precios según el volumen de tu pedido.</li>
+          <li>Podés verlos y probarlos en nuestros locales de Almagro y Paternal.</li>
+        </ul>
+      </div>
+      <div class="panel mayor">
+        <h3>Patas para muebles</h3>
+        <p>Las mismas que usamos en nuestros sillones.</p>
+        <ul>
+          <li>De acero, importadas, en distintos modelos: fijas y regulables en altura.</li>
+          <li>También de madera.</li>
+          <li>Por caja cerrada o desde 100 unidades.</li>
+          <li>Stock permanente, y importación a pedido para volúmenes grandes.</li>
         </ul>
       </div>
     </div>
+    <p class="nota-proyectos">¿Equipás un proyecto para un cliente? Te pasamos fichas técnicas y, en los modelos que los tienen, los ensayos del INTI para tus presentaciones.</p>
   </div>
 </section>
 
@@ -339,6 +362,7 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
                   <option>Educación (escuela, universidad, instituto)</option>
                   <option>Gastronomía (restaurante, bar, heladería)</option>
                   <option>Comercio o venta de muebles</option>
+                  <option>Tapicería, carpintería o fábrica de muebles</option>
                   <option>Consorcio o administración de edificios</option>
                   <option>Estudio de arquitectura o diseño</option>
                   <option>Constructora o desarrolladora</option>
@@ -373,6 +397,7 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
               <label><input type="checkbox" value="Tándem para salas de espera"> Tándem para salas de espera</label>
               <label><input type="checkbox" value="Escritorios"> Escritorios</label>
               <label><input type="checkbox" value="Sillones"> Sillones</label>
+              <label><input type="checkbox" value="Patas para muebles"> Patas para muebles</label>
               <label><input type="checkbox" value="Otro"> Otro</label>
             </div>
             <div class="row">
