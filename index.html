@@ -114,6 +114,17 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
   .panel li::before{content:''; position:absolute; left:2px; top:9px; width:9px; height:9px; border-radius:2px; background:var(--oliva);}
   .panel.mayor{border-top:4px solid var(--mostaza);}
   .panel.edif{border-top:4px solid var(--terracotta);}
+  .confianza{display:grid; gap:20px; align-items:start;}
+  @media(min-width:860px){.confianza{grid-template-columns:1fr 2fr; gap:40px;}}
+  .rating{border:1px solid var(--line); border-radius:12px; padding:26px; background:var(--base);}
+  .rating .nota{font-family:'Outfit',sans-serif; font-weight:700; font-size:3rem; line-height:1; color:var(--azul-dark);}
+  .rating .estrellas{color:var(--mostaza); font-size:1.35rem; letter-spacing:3px; margin:6px 0 10px;}
+  .rating p{color:var(--soft); font-size:.96rem; margin-bottom:10px;}
+  .rating a{color:var(--azul); font-weight:600; font-size:.95rem;}
+  .clientes h2{font-size:clamp(1.4rem,2.6vw,1.9rem); margin-bottom:8px;}
+  .clientes p{color:var(--soft); margin-bottom:16px;}
+  .clientes ul{list-style:none; display:flex; flex-wrap:wrap; gap:10px;}
+  .clientes li{border:1px solid var(--line); border-radius:999px; padding:8px 16px; font-weight:600; color:var(--azul-dark); background:var(--base); font-size:.95rem;}
   .panel.proy{border-top:4px solid var(--oliva);}
 
   /* Formulario */
@@ -203,6 +214,34 @@ gtag('js',new Date());gtag('config','G-BRJS5M1CET');gtag('config','AW-781590286'
       <div class="plus"><span class="dot"></span><div><b>Stock y logística propia</b>Entregamos en todo el país.</div></div>
       <div class="plus"><span class="dot"></span><div><b>Factura A y cuenta corriente*</b>Para empresas e instituciones.</div></div>
       <div class="plus"><span class="dot"></span><div><b>Ensayos del INTI</b>Y Sello de Buen Diseño Argentino, en los modelos que lo tienen.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="confianza" class="alt">
+  <div class="container">
+    <div class="confianza">
+      <div class="rating">
+        <div class="nota">4,9</div>
+        <div class="estrellas" aria-label="Cinco estrellas">★★★★★</div>
+        <p>En Google, con más de 690 reseñas de clientes de nuestro local de Almagro. El showroom de Paternal tiene 5,0.</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Geben+Argentina+Lavalle+3100&amp;query_place_id=ChIJjyYqSYTLvJUR80miW63LRFs" target="_blank" rel="noopener">Leer las reseñas →</a>
+      </div>
+      <div class="clientes">
+        <span class="tag">Confían en nosotros</span>
+        <h2>Algunos clientes que confiaron en nosotros</h2>
+        <p>Clínicas, sanatorios, oficinas, casinos y cadenas de heladerías.</p>
+        <ul>
+          <li>Clínica Mater Dei</li>
+          <li>Sanatorio Güemes</li>
+          <li>Grupo IRSA</li>
+          <li>Estudio SBWM</li>
+          <li>Sindicato del Seguro</li>
+          <li>Casino de Santa Fe</li>
+          <li>Grupo B-Play</li>
+          <li>Grido</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
